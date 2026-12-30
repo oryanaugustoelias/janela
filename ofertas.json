@@ -1,0 +1,13 @@
+{
+  "config": {"marker": "832880", "sub": "site", "whatsapp": ""},
+  "ofertas": [
+    {"id": "san-juan", "nome": "San Juan", "pais": "Porto Rico", "ex": true, "de": "GRU", "para": "SJU", "ida": "2027-03-17", "volta": "2027-03-24", "preco": 1797, "media": 3162, "cia": "Arajet", "paradas": 1, "mala": false, "visto_eua": true, "visto_em": "2026-12-29T19:18:00-03:00"},
+    {"id": "salvador", "nome": "Salvador", "de": "GRU", "para": "SSA", "ida": "2027-04-28", "volta": "2027-05-04", "preco": 668, "media": 1149, "cia": "LATAM", "paradas": 0, "mala": true, "visto_em": "2026-12-29T19:18:00-03:00"},
+    {"id": "florianopolis", "nome": "Florianópolis", "de": "GRU", "para": "FLN", "ida": "2027-05-10", "volta": "2027-05-13", "preco": 379, "media": 653, "cia": "Gol", "paradas": 0, "mala": true, "visto_em": "2026-12-29T19:18:00-03:00"},
+    {"id": "nova-york", "nome": "Nova York", "ex": true, "de": "GRU", "para": "EWR", "ida": "2027-03-09", "volta": "2027-03-24", "preco": 2551, "media": 4299, "cia": "Arajet", "paradas": 1, "mala": false, "visto_eua": true, "visto_em": "2026-12-29T19:18:00-03:00"},
+    {"id": "porto-seguro", "nome": "Porto Seguro", "de": "CGH", "para": "BPS", "ida": "2027-01-27", "volta": "2027-02-05", "preco": 613, "media": 957, "cia": "Azul", "paradas": 0, "mala": true, "visto_em": "2026-12-29T19:18:00-03:00"},
+    {"id": "recife", "nome": "Recife", "de": "CGH", "para": "REC", "ida": "2027-04-22", "volta": "2027-04-27", "preco": 820, "media": 1243, "cia": "Azul e Gol", "paradas": 0, "mala": true, "visto_em": "2026-12-29T19:18:00-03:00"},
+    {"id": "orlando", "nome": "Orlando", "ex": true, "de": "GRU", "para": "SFB", "ida": "2027-02-19", "volta": "2027-03-02", "preco": 2757, "media": 4109, "cia": "Arajet", "paradas": 1, "mala": false, "visto_eua": true, "visto_em": "2026-12-29T19:18:00-03:00"},
+    {"id": "foz-do-iguacu", "nome": "Foz do Iguaçu", "de": "CGH", "para": "IGU", "ida": "2027-06-13", "volta": "2027-06-17", "preco": 714, "media": 1037, "cia": "Azul", "paradas": 0, "mala": true, "visto_em": "2026-12-29T19:18:00-03:00"}
+  ]
+}
