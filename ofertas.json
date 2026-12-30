@@ -1,4 +1,5 @@
 {
+  "atualizado_em": "2026-12-29T21:22:00-03:00",
   "config": {"marker": "832880", "sub": "site", "whatsapp": ""},
   "ofertas": [
     {"id": "san-juan", "nome": "San Juan", "pais": "Porto Rico", "ex": true, "de": "GRU", "para": "SJU", "ida": "2027-03-17", "volta": "2027-03-24", "preco": 1797, "media": 3162, "cia": "Arajet", "paradas": 1, "mala": false, "visto_eua": true, "visto_em": "2026-12-29T19:18:00-03:00"},
